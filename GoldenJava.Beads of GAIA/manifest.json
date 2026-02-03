@@ -1,0 +1,20 @@
+{
+  "Group": "GoldenJava",
+  "Name": "Beads of GAIA",
+  "Version": "1.0.0",
+  "Description": "Avatar codename: G.A.I.A. has ceased function and fallen into a slumber yet echoes of her power, the elements, have soaked into her world. Certain beings carry the ability to draw out her power. Find them. and SLAY THEM.",
+  "Authors": [
+    {
+      "Name": "GoldenJava",
+      "Email": "",
+      "Url": ""
+    }
+  ],
+  "Website": "",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}

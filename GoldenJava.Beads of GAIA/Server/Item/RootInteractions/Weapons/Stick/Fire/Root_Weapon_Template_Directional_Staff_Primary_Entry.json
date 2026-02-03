@@ -1,0 +1,11 @@
+{
+  "Interactions": [
+    "Template_Weapon_Direction_Staff_Primary_Entry"
+  ],
+  "Tags": {
+    "Attack": [
+      "Ranged"
+    ]
+  },
+  "RequireNewClick": true
+}

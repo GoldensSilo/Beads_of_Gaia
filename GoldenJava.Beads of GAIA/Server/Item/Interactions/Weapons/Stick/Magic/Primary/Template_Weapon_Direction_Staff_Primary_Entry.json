@@ -1,0 +1,62 @@
+{
+  "Type": "MovementCondition",
+  "Back": {
+    "Type": "Charging",
+    "Next": {
+      "1.5": {
+        "Type": "Serial",
+        "Interactions": [
+          {
+            "Type": "StatsCondition",
+            "Costs": {
+              "MagicCharges": 8
+            },
+            "LessThan": false,
+            "Next": {
+              "Type": "SpawnNPC",
+              "EntityId": "Golem_Crystal_Flame",
+              "SpawnOffset": {
+                "Y": 1
+              },
+              "Next": {
+                "Type": "ChangeStat",
+                "StatModifiers": {
+                  "MagicCharges": -8
+                }
+              }
+            },
+            "Failed": {}
+          }
+        ]
+      }
+    },
+    "AllowIndefiniteHold": true,
+    "DisplayProgress": true,
+    "Failed": {
+      "Type": "Serial",
+      "Interactions": [
+        {
+          "Type": "StatsCondition",
+          "Costs": {
+            "MagicCharges": 4
+          },
+          "LessThan": false
+        },
+        {
+          "Type": "ChangeStat",
+          "StatModifiers": {
+            "MagicCharges": -4
+          }
+        },
+        {
+          "Type": "SpawnNPC",
+          "SpawnOffset": {
+            "Y": 1
+          },
+          "EntityId": "Golem_Firesteel",
+          "UseLatestTarget": true
+        }
+      ]
+    }
+  }
+}
